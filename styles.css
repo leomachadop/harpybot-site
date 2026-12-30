@@ -314,7 +314,7 @@ h1, h2, h3, .brand, .button, .nav a, dt, dd { overflow-wrap: anywhere; }
   animation: harpy-blink 4.8s ease-in-out infinite;
 }
 .hero-mascot .pupil {
-  animation: harpy-look 9s ease-in-out infinite;
+  animation: harpy-look 6s ease-in-out infinite;
 }
 .hero-mascot .wing-left {
   transform-origin: 88% 12%;
@@ -322,18 +322,18 @@ h1, h2, h3, .brand, .button, .nav a, dt, dd { overflow-wrap: anywhere; }
 }
 .hero-mascot .wing-right {
   transform-origin: 12% 12%;
-  animation: harpy-wave 9s ease-in-out infinite;
+  animation: harpy-wave 6s ease-in-out infinite;
 }
 .hero-mascot .beak-lower {
   transform-origin: 50% 0%;
-  animation: harpy-chirp 9s ease-in-out infinite;
+  animation: harpy-chirp 6s ease-in-out infinite;
 }
 .hero-mascot .fx { opacity: 0; }
-.hero-mascot .fx-zzz { animation: harpy-fx 18s ease-in-out infinite; }
-.hero-mascot .fx-think { animation: harpy-fx 18s ease-in-out 6s infinite; }
+.hero-mascot .fx-zzz { animation: harpy-fx 12s ease-in-out infinite; }
+.hero-mascot .fx-think { animation: harpy-fx 12s ease-in-out 4s infinite; }
 .hero-mascot .fx-heart {
   transform-origin: 50% 50%;
-  animation: harpy-fx-heart 18s ease-in-out 12s infinite;
+  animation: harpy-fx-heart 12s ease-in-out 8s infinite;
 }
 
 @keyframes harpy-breathe {
