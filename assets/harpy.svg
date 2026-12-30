@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -24 320 344" aria-hidden="true">
+  <defs>
+    <radialGradient id="belly" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#fff8ec"></stop><stop offset="100%" stop-color="#f3dfc2"></stop>
+    </radialGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6f83a3"></stop><stop offset="100%" stop-color="#43536e"></stop>
+    </linearGradient>
+  </defs>
+  <ellipse cx="160" cy="292" rx="82" ry="14" fill="#3b3550" opacity=".14"></ellipse>
+  <g class="whole">
+    <g class="crest" fill="#7787a0">
+      <path d="M112 78 Q92 28 70 18 Q104 8 124 58 Z"></path>
+      <path d="M138 62 Q132 10 112 0 Q148 -2 156 50 Z"></path>
+      <path d="M166 58 Q176 6 198 -2 Q204 34 184 62 Z"></path>
+      <path d="M192 70 Q220 28 244 26 Q228 62 204 82 Z"></path>
+    </g>
+    <path d="M92 238 Q58 262 44 292 Q82 292 104 264 Z" fill="#54657f"></path>
+    <path d="M228 238 Q262 262 276 292 Q238 292 216 264 Z" fill="#54657f"></path>
+    <ellipse cx="160" cy="205" rx="86" ry="82" fill="url(#belly)"></ellipse>
+    <path id="wing-left" class="wing-left" d="M88 164 Q48 196 58 248 Q66 272 92 258 Q112 224 104 178 Z" fill="url(#wing)"></path>
+    <path id="wing-right" class="wing-right" d="M232 164 Q272 196 262 248 Q254 272 228 258 Q208 224 216 178 Z" fill="url(#wing)"></path>
+    <circle id="head" cx="160" cy="128" r="78" fill="url(#belly)"></circle>
+    <ellipse cx="102" cy="150" rx="15" ry="9" fill="#ffb59e" opacity=".65"></ellipse>
+    <ellipse cx="218" cy="150" rx="15" ry="9" fill="#ffb59e" opacity=".65"></ellipse>
+    <g id="eyes"><g class="eye" id="eye-left">
+      <circle cx="126" cy="126" r="17" fill="#fff"></circle>
+      <g class="pupil"><circle cx="126" cy="128" r="11" fill="#8a4b12"></circle><circle cx="126" cy="128" r="6" fill="#2b1c10"></circle><circle cx="122" cy="122" r="3.5" fill="#fff"></circle></g>
+    </g>
+    <g class="eye" id="eye-right">
+      <circle cx="194" cy="126" r="17" fill="#fff"></circle>
+      <g class="pupil"><circle cx="194" cy="128" r="11" fill="#8a4b12"></circle><circle cx="194" cy="128" r="6" fill="#2b1c10"></circle><circle cx="190" cy="122" r="3.5" fill="#fff"></circle></g>
+    </g>
+    </g>
+    <g id="beak">
+    <path d="M160 138 Q178 150 168 164 Q160 172 152 164 Q142 150 160 138Z" fill="#43536e"></path>
+    <path class="beak-lower" d="M148 164 Q160 176 172 164 Q166 182 160 182 Q154 182 148 164Z" fill="#f08a5d"></path></g>
+    <g fill="#f08a3c">
+      <path d="M112 282 q-14 10 -4 14 q8 2 12-6 q4 10 13 7 q7-4-3-15Z"></path>
+      <path d="M190 282 q-10 11 -3 15 q9 3 13-7 q4 8 12 6 q10-4-4-14Z"></path>
+    </g>
+  </g>
+</svg>
